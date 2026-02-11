@@ -1,0 +1,6 @@
+numpy
+scipy
+matplotlib
+nibabel
+scikit-image
+connected-components-3d
