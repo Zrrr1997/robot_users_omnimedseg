@@ -40,10 +40,6 @@ This repository provides two Python scripts for simulating **annotation interact
 ## Installation
 
 ```bash
-# Clone the repository
-git clone <repo_url>
-cd <repo_dir>
-
 # Recommended: create a virtual environment
 conda create -n robot_users python=3.9
 conda activate robot_users
